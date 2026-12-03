@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projection Team — free worship presentation software for Windows</title>
+<meta name="description" content="Offline worship presentation software for Windows: lyrics, scripture, media, a stage display, a lower third for streaming and NDI output.">
+<link rel="icon" href="favicon.ico">
+<style>
+  :root {
+    --purple: #4a1a8c; --purple-deep: #24104a; --gold: #f3c24f; --gold-deep: #c99320;
+    --ink: #1e1830; --muted: #5d5670; --paper: #faf8fd; --line: #e6e0f0;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; color: var(--ink); background: var(--paper); }
+  a { color: var(--purple); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  header.hero { background: radial-gradient(circle at 20% 10%, #6a2fb8 0%, var(--purple) 35%, var(--purple-deep) 100%); color: #fff; padding: 72px 0 88px; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
+  .hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.1; margin: 0 0 16px; letter-spacing: -0.02em; }
+  .hero p.lead { font-size: 1.2rem; color: #e4dbf5; margin: 0 0 32px; max-width: 34em; }
+  .hero img { width: 220px; height: 220px; filter: drop-shadow(0 18px 40px rgba(0,0,0,.4)); }
+  .btn { display: inline-block; padding: 16px 30px; border-radius: 12px; font-weight: 700; text-decoration: none; font-size: 1.1rem; }
+  .btn-gold { background: linear-gradient(180deg, #ffd977, var(--gold) 60%, var(--gold-deep)); color: var(--purple-deep); box-shadow: 0 6px 20px rgba(243,194,79,.35); }
+  .btn-gold:hover { filter: brightness(1.05); }
+  .btn-ghost { color: #fff; border: 2px solid rgba(255,255,255,.35); margin-left: 12px; padding: 14px 24px; }
+  .btn-ghost:hover { border-color: #fff; }
+  .meta { margin-top: 18px; font-size: .92rem; color: #cbbde6; }
+  .meta a { color: #fff; }
+
+  section { padding: 64px 0; }
+  section + section { border-top: 1px solid var(--line); }
+  h2 { font-size: 1.8rem; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 32px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+  .card h3 { margin: 0 0 6px; font-size: 1.1rem; color: var(--purple); }
+  .card p { margin: 0; color: var(--muted); font-size: .97rem; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  ul.check { list-style: none; padding: 0; margin: 0; }
+  ul.check li { padding: 6px 0 6px 30px; position: relative; }
+  ul.check li::before { content: "✓"; position: absolute; left: 0; color: var(--gold-deep); font-weight: 700; }
+  ol.steps { padding-left: 22px; margin: 0; }
+  ol.steps li { padding: 6px 0; }
+  .note { background: #fff8e6; border: 1px solid #f1dc9f; border-radius: 10px; padding: 12px 16px; font-size: .95rem; margin-top: 16px; }
+
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f3eefa; font-size: .9rem; color: var(--muted); font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  code { font-family: Consolas, "Cascadia Mono", monospace; font-size: .92em; background: #f0ebf7; padding: 1px 6px; border-radius: 5px; }
+
+  footer { background: var(--purple-deep); color: #cbbde6; padding: 32px 0; font-size: .92rem; }
+  footer a { color: #fff; }
+
+  @media (max-width: 760px) {
+    .hero .wrap, .two { grid-template-columns: 1fr; }
+    .hero img { width: 130px; height: 130px; order: -1; }
+    .btn-ghost { margin: 12px 0 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Projection Team</h1>
+      <p class="lead">Free, offline worship presentation software for Windows. Lyrics, scripture, media and slides on the projector, a confidence monitor on stage, and a lower third for your livestream — all from one screen.</p>
+      <a class="btn btn-gold" href="https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeam-1.0.0-x64.msi">⬇ Download for Windows</a>
+      <a class="btn btn-ghost" href="https://github.com/robertnarak/Projection-releases#readme">User guide</a>
+      <div class="meta">Version 1.0.0 · 64-bit installer (.msi) · Windows 10 or 11 ·
+        <a href="https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeam.exe">portable .exe</a> ·
+        <a href="https://github.com/robertnarak/Projection-releases/releases">all releases</a></div>
+    </div>
+    <img src="logo.png" alt="Projection Team logo">
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>One operator, every screen</h2>
+    <p class="sub">Every output follows the same live slide.</p>
+    <div class="grid">
+      <div class="card"><h3>Main</h3><p>Full-screen audience slides on the projector, with themes, motion backgrounds and smooth lyric entrances.</p></div>
+      <div class="card"><h3>Stage</h3><p>A confidence monitor with the current and next slide, a clock, countdowns and private messages to the band.</p></div>
+      <div class="card"><h3>Stream</h3><p>A lower-third lyrics bar on green, ready for chroma key in OBS or a video mixer.</p></div>
+      <div class="card"><h3>NDI</h3><p>Main, Lower third and Stage as network sources for OBS, vMix and Wirecast — the lower third with real transparency.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Everything a Sunday needs</h2>
+    <p class="sub">Built to work the way other worship software does, so volunteers feel at home.</p>
+    <div class="grid">
+      <div class="card"><h3>Songs</h3><p>Searchable library, a lyrics editor with Tidy for pasted text, arrangements like <code>V1 C V2 C B C</code>, and CCLI usage reports.</p></div>
+      <div class="card"><h3>Bring your library</h3><p>Import from EasyWorship 6/7, OpenLyrics, SongSelect, ChordPro, ProPresenter 4–6 and plain text.</p></div>
+      <div class="card"><h3>Scripture</h3><p>Type a reference and go. Download Bibles in-app, and show a second translation under each verse.</p></div>
+      <div class="card"><h3>Themes</h3><p>A layer designer with shapes, images, gradients, live clocks and countdowns, shareable as <code>.ptheme</code> files.</p></div>
+      <div class="card"><h3>Media &amp; slides</h3><p>Pictures, videos, PDFs and PowerPoint decks — drag them straight from File Explorer onto the schedule.</p></div>
+      <div class="card"><h3>Offline</h3><p>No account, no subscription, no internet needed during the service. Your data stays on your PC.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap two">
+    <div>
+      <h2>Requirements</h2>
+      <ul class="check">
+        <li>Windows 10 version 2004 or later, or Windows 11 (64-bit)</li>
+        <li>No .NET or other runtime to install — it's built in</li>
+        <li>A projector or second screen for the audience (a test window works without one)</li>
+      </ul>
+      <h3 style="margin-top:28px">Optional</h3>
+      <table>
+        <tr><th>Feature</th><th>Needs</th></tr>
+        <tr><td>NDI output</td><td>The free <a href="https://ndi.video/tools/">NDI Tools / runtime</a></td></tr>
+        <tr><td>PowerPoint slides</td><td>PowerPoint installed (or save the deck as PDF)</td></tr>
+        <tr><td>EasyWorship import, PDF slides</td><td>Nothing — built into Windows</td></tr>
+      </table>
+    </div>
+    <div>
+      <h2>Install</h2>
+      <ol class="steps">
+        <li><a href="https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeam-1.0.0-x64.msi">Download the installer</a> and open it.</li>
+        <li>If Windows shows <em>“Windows protected your PC”</em>, click <strong>More info ▸ Run anyway</strong>.</li>
+        <li>Choose a folder and finish. Open <strong>Projection Team</strong> from the Start menu or desktop.</li>
+      </ol>
+      <div class="note">The installer isn't code-signed yet, which is why SmartScreen warns about an unknown publisher.</div>
+      <p style="color:var(--muted);font-size:.95rem;margin-top:20px">Installing a newer version upgrades in place. Uninstall from <strong>Settings ▸ Apps</strong>; your songs and themes in <code>%APPDATA%\Projection</code> are kept. Prefer not to install? Use the <a href="https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeam.exe">portable .exe</a>.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Projection Team · <a href="https://github.com/robertnarak/Projection-releases#readme">User guide</a> · <a href="https://github.com/robertnarak/Projection-releases/releases">Releases</a> · <a href="https://github.com/robertnarak/Projection-releases/issues">Report a problem</a><br>
+    Rehearse on the actual PC and projector before using it in a service, especially with video and NDI.
+  </div>
+</footer>
+
+</body>
+</html>
