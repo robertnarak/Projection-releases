@@ -9,11 +9,12 @@ Projection Team is offline worship presentation software for Windows, in the sam
 
 ## Download
 
-**[⬇ Download Projection Team for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeam-1.1.1-x64.msi)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
+**[⬇ Download Projection Team for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeam-Setup-1.2.0.exe)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
 
 | File | What it is |
 | --- | --- |
-| `ProjectionTeam-1.1.1-x64.msi` | The installer. Adds Projection Team to Program Files, the Start menu and the desktop. |
+| `ProjectionTeam-Setup-1.2.0.exe` | The setup. Adds Projection Team to Program Files, the Start menu and the desktop. |
+| `ProjectionTeam-1.2.0-x64.msi` | The same app as a plain Windows Installer package, for IT deployment. Earlier versions also update themselves from it. |
 | `ProjectionTeam.exe` | A portable copy. Runs from any folder or USB stick without installing. |
 
 ### Requirements
@@ -21,18 +22,35 @@ Projection Team is offline worship presentation software for Windows, in the sam
 - Windows 10 version 2004 (May 2020 update) or later, or Windows 11, 64-bit.
 - Nothing else. .NET is built into the download, so there is no runtime to install.
 - A second screen or projector for the audience output (a test window works without one).
+- No codecs to install for MP4 (H.264) and WMV videos, which Windows already plays. Some other formats need a Store extension: see [Video formats](#video-formats).
+- On **Windows N editions** (for example "Windows 11 Pro N"), install the free **Media Feature Pack** (Settings ▸ Apps ▸ Optional features) first. Without it, videos and cameras do not play.
+
+Suggested hardware. These are guidelines, not measured limits, so rehearse on the real PC:
+
+| | Lyrics, scripture, pictures, one output | Video backgrounds, several outputs, NDI |
+| --- | --- | --- |
+| Processor | 64-bit (x64) dual-core, about 2 GHz | Quad-core (Intel Core i5 8th gen, AMD Ryzen 5 or newer) |
+| Memory | 4 GB | 8 GB or more |
+| Graphics | DirectX 11 integrated graphics | Recent integrated or dedicated graphics with H.264 hardware decoding |
+| Disk | 250 MB free | An SSD, with room for your videos |
+| Screen | Operator screen at least 1280×720 | Operator screen plus a 1920×1080 projector or TV |
+| Network | Only for updates and Bible downloads | Wired gigabit for NDI |
+
+NDI uses the most processor time, because every NDI source is drawn in software at the chosen frame rate. ARM PCs are not supported.
 
 ### Install
 
-1. Download the `.msi` and open it.
-2. The installer is not code-signed yet, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info ▸ Run anyway**.
-3. Choose a folder (the default is `C:\Program Files\Projection Team`) and finish. Start it from the Start menu or the desktop shortcut.
+1. Download `ProjectionTeam-Setup-1.2.0.exe` and open it.
+2. The setup is not code-signed yet, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info ▸ Run anyway**.
+3. Click **Install**, then **Yes** when Windows asks for permission. **Options** picks another folder (the default is `C:\Program Files\Projection Team`). When it finishes, **Open Projection Team** starts it. After that, use the Start menu or the desktop shortcut.
 
 ### Updates
 
-Projection Team checks for a new version about 10 seconds after it starts, and **Help ▸ Check for updates…** checks on demand. When there is one, a window shows what's new. **Update now** downloads it, checks it against the checksum GitHub publishes, closes Projection Team, installs it in the same folder and opens it again. Windows asks for permission to install. The portable `.exe` replaces itself the same way. **Later** asks again at the next start. Automatic updates start with version 1.1.0, so install 1.1.0 by hand once if you have 1.0.0.
+Projection Team checks for a new version about 10 seconds after it starts, and **Help ▸ Check for updates…** checks on demand. When there is one, a window shows what's new. **Update now** downloads it, checks it against the checksum GitHub publishes, closes Projection Team, installs it in the same folder and opens it again. Windows asks for permission to install. The portable `.exe` replaces itself the same way. **Later** asks again at the next start, and **Skip this version** stops asking about that version. Automatic updates start with version 1.1.0, so install a newer version by hand once if you have 1.0.0.
 
-Installing a newer `.msi` by hand also upgrades the old version in place. To remove it, use **Settings ▸ Apps ▸ Projection Team ▸ Uninstall**. Your songs, themes and settings in `%APPDATA%\Projection` are kept.
+The update window never interrupts a service: while any output (main, stage, stream or NDI) is on, it waits until they are all off. It appears without taking the keyboard, so a key meant for the slides cannot start an update.
+
+Running a newer setup by hand also upgrades the old version in place. To remove it, use **Settings ▸ Apps ▸ Projection Team ▸ Uninstall**. Your songs, themes and settings in `%APPDATA%\Projection` are kept.
 
 ## Optional extras
 
@@ -133,11 +151,31 @@ Themes made before layers existed look the same as before. **Export** saves a th
 - **Scripture.** A **Second version** box shows another translation under each verse, for example for a bilingual congregation.
 - **Background on a song.** Right-click a song, scripture, text or countdown item and choose **Set background**, or drop a picture or video onto that row. The words keep the theme. Dropping onto empty schedule space still adds a media item. A video background is decoded once: on the main output if it is open, otherwise on the NDI main feed, otherwise on the live monitor. The other screens show the theme colour (or its picture) with a Motion badge, so a laptop is not decoding the same file four times. Theme videos follow the same rule.
 - **Presentations.** Add PDF or PowerPoint files with **Slides** or by dragging them in.
-  - Each page becomes a picture slide.
-  - Pages are cached in `%APPDATA%\Projection\Presentations`, so opening the same file again is instant.
-  - PowerPoint runs hidden and opens the file read-only.
+  - Each page becomes a picture slide, at the page's own shape (16:9, 4:3 or portrait), fitted inside 1920×1080.
+  - PDFs work on every PC. PowerPoint files (`.pptx`, `.pptm`, `.ppt`, `.pps`, `.ppsx`, `.ppsm`, `.potx`, `.odp`) need Microsoft PowerPoint installed; without it, save the deck as PDF and add the PDF.
+  - PowerPoint runs hidden and opens the file read-only. Hidden slides are skipped and slides keep their numbers from the deck. Animations, transitions, notes and embedded videos are not kept.
+  - If PowerPoint does not answer within two minutes (usually a password or Protected View prompt nobody can see), the import stops with a message. Open the file in PowerPoint once, or save it as PDF.
+  - Several files dropped at once are prepared one after another, in order.
+  - Pages are cached in `%APPDATA%\Projection\Presentations`, so opening the same file again is instant. Pictures not used for 60 days are removed at start. If a schedule's pictures are missing but the original file is still there, they are made again.
 - **Countdown.** Count down for a length of time (`5:00`) or until a time of day (`10:30`). Put `{countdown}` anywhere in the slide text. The countdown also shows on the stage display. It can move to the next item at zero.
 - **Auto-advance and loop.** Right-click a schedule item and choose how many seconds each slide stays up. Choose **Loop** to start again after the last slide, as an announcement loop does. Choosing a slide by hand restarts the timer.
+
+## Video formats
+
+Videos play through Windows' own media player, so what plays depends on the codecs Windows has. The app accepts `.mp4`, `.m4v`, `.mov`, `.wmv`, `.avi`, `.mkv` and `.webm`.
+
+| Format | Plays? |
+| --- | --- |
+| MP4, M4V or MOV with H.264 video and AAC audio | Yes, built into Windows. The safest choice. |
+| WMV | Yes, built into Windows. |
+| HEVC (H.265), as many phones record | Only with the paid HEVC Video Extensions from the Microsoft Store. Some PCs come with them. |
+| AV1 | Only with the free AV1 Video Extension from the Microsoft Store. |
+| MKV | Usually, when the video inside is H.264. |
+| AVI | Only when Windows has the codec inside it (DivX and Xvid often are not). |
+| WebM (VP8, VP9) | Unreliable, even with the Web Media Extensions. |
+| ProRes and other editing formats | No. |
+
+When a video cannot play, the status bar says so. If in doubt, convert it to MP4 (H.264), for example with HandBrake's "Fast 1080p30" preset, and test it on the service PC before the day.
 
 ## NDI
 
@@ -168,10 +206,13 @@ The status bar shows how many receivers are watching. Frames are drawn only when
 | Logo / Clear text / Black | F6 / F7 / F12 |
 | Clear everything | Esc |
 | New / open / save schedule | Ctrl+N / Ctrl+O / Ctrl+S |
+| Save schedule as | Ctrl+Shift+S |
+| Search the library | Ctrl+F |
+| Keyboard shortcuts | F1 |
 | Edit song | F2 |
 | Theme designer: undo / redo / duplicate / delete layer | Ctrl+Z / Ctrl+Y / Ctrl+D / Del |
 
-When a library or schedule list has focus, the arrow keys move within that list. Click the live slides or a toolbar button to send the arrow keys back to the live screen.
+When a library or schedule list has focus, the arrow keys move within that list. Click the live slides or any button (Black, Logo, an output toggle) to send the arrow keys and Space back to the live screen; Space never flips a toggle that has focus.
 
 ## Data
 
@@ -185,6 +226,8 @@ Everything lives in `%APPDATA%\Projection`:
 | `Bibles\` | Imported Bibles |
 | `Media\` | Media from imported themes |
 | `Presentations\` | Cached presentation pages |
+| `Thumbnails\` | Video still pictures for the media library |
+| `error-log.txt` | Unexpected errors, for troubleshooting. The app keeps running after them. |
 
 Saving runs in the background and every file is written atomically. Schedules save as `.pschedule` files, and an autosave of the current schedule comes back on the next launch.
 
