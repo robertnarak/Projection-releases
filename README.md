@@ -2,19 +2,19 @@
 
 Projection Team is offline worship presentation software for Windows, in the same family as EasyWorship, ProPresenter and FreeShow. One operator screen drives every output from the same live slide:
 
-- **Main**: the full-screen audience slides on the projector.
+- **Live** (the main output): the full-screen audience slides on the projector. Its button is the last one at the right end of the toolbar.
 - **Stage**: a confidence monitor with the current slide, the next slide, a clock, any countdown and a private stage message.
 - **Stream**: a lower-third lyrics bar on green for chroma key in OBS or a video mixer.
 - **NDI**: Main, Lower third and Stage sent over the network as NDI sources. The lower third has a real transparent background, so it needs no keying.
 
 ## Download
 
-**[⬇ Download Projection Team for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.3.0.exe)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
+**[⬇ Download Projection Team for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.4.0.exe)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
 
 | File | What it is |
 | --- | --- |
-| `ProjectionTeamSetup-1.3.0.exe` | The setup. Adds Projection Team to Program Files, the Start menu and the desktop. |
-| `ProjectionTeam-1.3.0-x64.msi` | The same app as a plain Windows Installer package, for IT deployment. Earlier versions also update themselves from it. |
+| `ProjectionTeamSetup-1.4.0.exe` | The setup. Adds Projection Team to Program Files, the Start menu and the desktop. |
+| `ProjectionTeam-1.4.0-x64.msi` | The same app as a plain Windows Installer package, for IT deployment. Earlier versions also update themselves from it. |
 | `ProjectionTeam.exe` | A portable copy. Runs from any folder or USB stick without installing. |
 
 ### Requirements
@@ -40,7 +40,7 @@ NDI uses the most processor time, because every NDI source is drawn in software 
 
 ### Install
 
-1. Download `ProjectionTeamSetup-1.3.0.exe` and open it.
+1. Download `ProjectionTeamSetup-1.4.0.exe` and open it.
 2. The setup is not code-signed yet, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info ▸ Run anyway**.
 3. Click **Install**, then **Yes** when Windows asks for permission. **Options** picks another folder (the default is `C:\Program Files\Projection Team`). When it finishes, **Open Projection Team** starts it. After that, use the Start menu or the desktop shortcut.
 
@@ -65,7 +65,7 @@ Some features use other software that is already on the PC, and switch themselve
 ## The screen
 
 ```
-┌ Menu · toolbar: New Open Save | Song Import Scripture Media Text Slides Countdown Themes | Main Stage Stream NDI ─ Alert Stage msg Settings ┐
+┌ Menu · toolbar: New Open Save | Song Import Scripture Media Text Slides Countdown Themes | Alert Stage msg Options ─ Stage Stream NDI Live ┐
 ├──────────────┬────────────────────────────┬────────────────────────────┤
 │ SCHEDULE     │ PREVIEW   (theme ▾)        │ LIVE                       │
 │ ♪ Song       │ slide thumbnails           │ slide thumbnails           │
@@ -139,10 +139,33 @@ The theme designer works like a small graphics editor:
   - The text box can be placed and sized anywhere.
   - Text options: italic, all caps and line spacing.
   - Shadow colour and offset, and outline colour and width.
-  - A rounded backdrop panel behind the words.
+  - A rounded backdrop panel behind the words: one box around all lines, or **Behind each line**, a bar per line that starts and ends with that line's words, so short lines get short bars. The box or bars are filled with a colour, a gradient (second colour and angle), or a looping motion video, as if seen through them (the main output plays it; previews and the lower third show a still frame).
   - **Lyric style.** A second colour paints every other line. A gradient colour runs across each line (90° is top to bottom). Text in parentheses is drawn smaller, in the caption colour, which is the usual place for a translation.
-  - **Entrance.** Cut, Dissolve, By line or By word. It plays when the live lyric changes and is finished in a fraction of a second, so Next and Space still move to the next slide. Thumbnails, the preview and the lower third show the finished words. The lower third uses the theme's typeface and colours on its plate.
+  - **Entrance.** Cut, Dissolve, By line or By word. It plays when the live lyric changes and is finished in a fraction of a second, so Next and Space still move to the next slide. Thumbnails, the preview and the lower third show the finished words. With no lower-third theme chosen, the lower third uses the slide theme's typeface and colours on its plate; when that theme's box is set to Behind each line, it draws those bars instead of the plate.
 - **Undo and redo.** Ctrl+Z and Ctrl+Y. A sample picker shows short lyrics, long lyrics and scripture.
+
+### Demo themes
+
+The app comes with 26 ready-made themes, in four folders on the Themes tab:
+
+| Folder | Themes |
+| --- | --- |
+| Demo · Song screens | Aurora, Bold Worship, Line Bars, Sunset Glow, Minimal Light, Clean White, Neon Night, Framed, Camera Lyrics, Large Print |
+| Demo · Scripture screens | Parchment, Night Reading, Modern Verse, Verse Card, Large Print Verse, Camera Verse |
+| Demo · Song lower thirds | Classic Band, Line Bars, Gradient Bars, Clean Shadow, Left Plate, Light Card |
+| Demo · Scripture lower thirds | Verse Banner, Verse Bars, Left Verse Card, Minimal Verse |
+
+They are ordinary themes: edit, duplicate or delete them. They are added once, also to an existing library, and a demo you delete does not come back.
+
+### Lower-third themes
+
+A lower-third theme is drawn over the camera on the stream output and the NDI lower third. Its background is only a preview backdrop; the outputs show the green key or transparency there. Everything else works like a normal theme, so the text box, fonts, bars or box behind the text, and layers such as bands or accent lines all show on the stream.
+
+- **Make one:** on the Themes tab, open **Lower thirds** and click New theme, or tick **Lower third** next to the name in the theme designer.
+- **Use one:** in Settings, choose the **Song lower third** and **Scripture lower third**. During a service, the camera button in the Live panel's header switches the lower third for what is live. **Default for songs / scripture** on the Themes tab does the same for a selected lower-third theme.
+- **Same as the slide theme** keeps the standard plate, which uses the slide's own theme.
+
+Lower-third themes are left out of the big-screen theme lists (Preview theme box, Song themes, Scripture themes).
 
 Themes made before layers existed look the same as before. **Export** saves a theme with its pictures and videos as one `.ptheme` file. **Import** adds the file on another PC.
 
