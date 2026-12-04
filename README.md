@@ -9,12 +9,12 @@ Projection Team is offline worship presentation software for Windows, in the sam
 
 ## Download
 
-**[⬇ Download Projection Team for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.2.0.exe)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
+**[⬇ Download Projection Team for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.3.0.exe)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
 
 | File | What it is |
 | --- | --- |
-| `ProjectionTeamSetup-1.2.0.exe` | The setup. Adds Projection Team to Program Files, the Start menu and the desktop. |
-| `ProjectionTeam-1.2.0-x64.msi` | The same app as a plain Windows Installer package, for IT deployment. Earlier versions also update themselves from it. |
+| `ProjectionTeamSetup-1.3.0.exe` | The setup. Adds Projection Team to Program Files, the Start menu and the desktop. |
+| `ProjectionTeam-1.3.0-x64.msi` | The same app as a plain Windows Installer package, for IT deployment. Earlier versions also update themselves from it. |
 | `ProjectionTeam.exe` | A portable copy. Runs from any folder or USB stick without installing. |
 
 ### Requirements
@@ -40,7 +40,7 @@ NDI uses the most processor time, because every NDI source is drawn in software 
 
 ### Install
 
-1. Download `ProjectionTeamSetup-1.2.0.exe` and open it.
+1. Download `ProjectionTeamSetup-1.3.0.exe` and open it.
 2. The setup is not code-signed yet, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info ▸ Run anyway**.
 3. Click **Install**, then **Yes** when Windows asks for permission. **Options** picks another folder (the default is `C:\Program Files\Projection Team`). When it finishes, **Open Projection Team** starts it. After that, use the Start menu or the desktop shortcut.
 
@@ -160,6 +160,20 @@ Themes made before layers existed look the same as before. **Export** saves a th
 - **Countdown.** Count down for a length of time (`5:00`) or until a time of day (`10:30`). Put `{countdown}` anywhere in the slide text. The countdown also shows on the stage display. It can move to the next item at zero.
 - **Auto-advance and loop.** Right-click a schedule item and choose how many seconds each slide stays up. Choose **Loop** to start again after the last slide, as an announcement loop does. Choosing a slide by hand restarts the timer.
 
+## Media
+
+The Media tab holds **Videos**, **Images** and **Audio** (`.mp3`, `.wav`, `.wma`, `.m4a`, `.aac`, `.flac`, `.ogg`).
+
+- **Folders.** Each type has its own folders, shown under it. **New folder** makes one under the type that is open. Drag tiles onto a folder to move them (only files of that type go in), or onto Videos, Images or Audio to take them out of a folder. Files dropped from File Explorer onto a folder are imported into it. Folders from earlier versions, which could hold mixed files, are split into a folder per type on the first start.
+- **Audio plays under the screen.** Going live with an audio file keeps the lyrics or video on screen and plays the sound behind them. A chip in the Live header shows the track and its time, with a stop button. **Next** starts an audio item in the schedule and moves on to the item after it.
+- **Media controls.** A bar under the live screen has play/pause, ±10 seconds, a position bar, repeat, mute, volume and speed, for the live video or the sound track. Ctrl+Space plays or pauses, and Ctrl+← / Ctrl+→ jump 10 seconds. The bar under Preview plays a video or audio item silently, so you can find a starting point; **Go live** then starts from there.
+- **Right-click a video or audio file:**
+  - **Edit…** clips it (start and end), and sets repeat, mute, volume and speed. For videos it also sets the aspect (Fit, Fill or Stretch) and a colour filter: black and white, sepia, warm, cool, faded or vivid, with brightness, contrast, saturation and a tint.
+  - **Repeat**, **Mute** and **Aspect ratio** change those settings without opening the editor.
+  - **Rename**, **File info…** (location, size, dates, length, picture size), **Show in File Explorer**, and **Replace file…** for a file that has moved. Replacing keeps the settings and updates the schedule.
+
+  Settings belong to the file and apply wherever it plays. Badges on the tile show what is set. A video's sound plays from the main output only.
+
 ## Video formats
 
 Videos play through Windows' own media player, so what plays depends on the codecs Windows has. The app accepts `.mp4`, `.m4v`, `.mov`, `.wmv`, `.avi`, `.mkv` and `.webm`.
@@ -204,6 +218,8 @@ The status bar shows how many receivers are watching. Frames are drawn only when
 | Jump to verse 1 to 9 | 1 – 9 |
 | Jump to chorus, bridge, pre-chorus, tag, ending | C, B, P, T, E |
 | Logo / Clear text / Black | F6 / F7 / F12 |
+| Play / pause live video or audio | Ctrl+Space |
+| Jump back / forward 10 seconds | Ctrl+← / Ctrl+→ |
 | Clear everything | Esc |
 | New / open / save schedule | Ctrl+N / Ctrl+O / Ctrl+S |
 | Save schedule as | Ctrl+Shift+S |
@@ -216,7 +232,7 @@ When a library or schedule list has focus, the arrow keys move within that list.
 
 ## Data
 
-Everything lives in `%APPDATA%\Projection`:
+Everything lives in `%APPDATA%\Projection` (`C:\Users\<you>\AppData\Roaming\Projection`). **Help ▸ Open data folder** opens it.
 
 | File or folder | Holds |
 | --- | --- |
