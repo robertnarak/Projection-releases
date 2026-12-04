@@ -9,11 +9,11 @@ Projection Team is offline worship presentation software for Windows, in the sam
 
 ## Download
 
-**[⬇ Download Projection Team for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeam-1.0.0-x64.msi)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
+**[⬇ Download Projection Team for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeam-1.1.0-x64.msi)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
 
 | File | What it is |
 | --- | --- |
-| `ProjectionTeam-1.0.0-x64.msi` | The installer. Adds Projection Team to Program Files, the Start menu and the desktop. |
+| `ProjectionTeam-1.1.0-x64.msi` | The installer. Adds Projection Team to Program Files, the Start menu and the desktop. |
 | `ProjectionTeam.exe` | A portable copy. Runs from any folder or USB stick without installing. |
 
 ### Requirements
@@ -28,7 +28,11 @@ Projection Team is offline worship presentation software for Windows, in the sam
 2. The installer is not code-signed yet, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info ▸ Run anyway**.
 3. Choose a folder (the default is `C:\Program Files\Projection Team`) and finish. Start it from the Start menu or the desktop shortcut.
 
-Installing a newer `.msi` upgrades the old version in place. To remove it, use **Settings ▸ Apps ▸ Projection Team ▸ Uninstall**. Your songs, themes and settings in `%APPDATA%\Projection` are kept.
+### Updates
+
+Projection Team checks for a new version about 10 seconds after it starts, and **Help ▸ Check for updates…** checks on demand. When there is one, a window shows what's new. **Update now** downloads it, checks it against the checksum GitHub publishes, closes Projection Team, installs it in the same folder and opens it again. Windows asks for permission to install. The portable `.exe` replaces itself the same way. **Later** asks again at the next start. Automatic updates start with version 1.1.0, so install 1.1.0 by hand once if you have 1.0.0.
+
+Installing a newer `.msi` by hand also upgrades the old version in place. To remove it, use **Settings ▸ Apps ▸ Projection Team ▸ Uninstall**. Your songs, themes and settings in `%APPDATA%\Projection` are kept.
 
 ## Optional extras
 
