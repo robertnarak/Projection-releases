@@ -9,12 +9,12 @@ Projection Team is offline worship presentation software for Windows, in the sam
 
 ## Download
 
-**[⬇ Download Projection Team for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.5.5.exe)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
+**[⬇ Download Projection Team for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.5.6.exe)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
 
 | File | What it is |
 | --- | --- |
-| `ProjectionTeamSetup-1.5.5.exe` | The setup. Adds Projection Team to Program Files, the Start menu and the desktop. |
-| `ProjectionTeam-1.5.5-x64.msi` | The same app as a plain Windows Installer package, for IT deployment. Earlier versions also update themselves from it. |
+| `ProjectionTeamSetup-1.5.6.exe` | The setup. Adds Projection Team to Program Files, the Start menu and the desktop. |
+| `ProjectionTeam-1.5.6-x64.msi` | The same app as a plain Windows Installer package, for IT deployment. Earlier versions also update themselves from it. |
 | `ProjectionTeam.exe` | A portable copy. Runs from any folder or USB stick without installing. |
 
 ### Requirements
@@ -40,7 +40,7 @@ NDI uses the most processor time, because every NDI source is drawn in software 
 
 ### Install
 
-1. Download `ProjectionTeamSetup-1.5.5.exe` and open it.
+1. Download `ProjectionTeamSetup-1.5.6.exe` and open it.
 2. The setup is not code-signed yet, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info ▸ Run anyway**.
 3. Click **Install**, then **Yes** when Windows asks for permission. **Options** picks another folder (the default is `C:\Program Files\Projection Team`). When it finishes, **Open Projection Team** starts it. After that, use the Start menu or the desktop shortcut.
 
@@ -70,12 +70,15 @@ Some features use other software that is already on the PC, and switch themselve
 │ SCHEDULE     │ PREVIEW   (theme ▾)        │ LIVE                       │
 │ ♪ Song       │ slide thumbnails           │ slide thumbnails           │
 │ 📖 Scripture │                            │                            │
-│ 🖼 Media     │ preview monitor            │ live monitor               │
-│ ▭ Slides     │ ‹ ›  Add to schedule  Go ▶ │ ‹ ›  Logo  Clear text  Black  Clear │
+│ 🖼 Media     │ Preview Output             │ Live Output                │
+│              │ picture, title, n of N ‹ › │ picture, title, n of N ‹ › │
+│ ▭ Slides     │ ⌄  Add to schedule   Go ▶  │ media controls             │
 ├──────────────┴────────────────────────────┴────────────────────────────┤
 │ [Songs] [Scriptures] [Media] [Themes]   library, search and details    │
 └ status bar: outputs, NDI receivers, messages, clock ───────────────────┘
 ```
+
+Panels sit flush, divided by thin lines, with compact 12-point text so lists show more at once. Under each slide list, the **Preview Output** and **Live Output** strip shows a small picture of that screen, the item's title, **Slide n of N** and ‹ › buttons, so the slides keep most of the height. Drag the top edge of a strip up or down to make its picture bigger or smaller; the size is remembered. The ⌄ button (or **View ▸ Show preview screen / Show live screen**) folds a strip away.
 
 The workflow matches other worship presentation software:
 
@@ -83,7 +86,7 @@ The workflow matches other worship presentation software:
 2. **Preview, then go live.** Choose a slide in Preview and press **Go live** (F5 or Ctrl+Enter). The next schedule item loads into Preview automatically.
 3. **Run the service.** Click live thumbnails or use the arrow keys, Space and Page Up/Down. At the end of an item, **Next** continues with the next schedule item.
 4. **Control the screen.**
-   - **Logo**, **Clear text** (keeps the background), **Black** and **Clear** sit under the live monitor.
+   - **Logo**, **Clear text** (keeps the background), **Black** and **Clear** sit in the toolbar.
    - **Alert** shows a banner to the audience, for example a nursery call.
    - **Stage msg** shows a note to the people on stage only.
 
