@@ -9,13 +9,11 @@ Projection Team is offline worship presentation software for Windows, in the sam
 
 ## Download
 
-**[⬇ Download Projection Team for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.9.0.exe)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
+**[⬇ Download Projection Team for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.10.0.exe)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
 
 | File | What it is |
 | --- | --- |
-| `ProjectionTeamSetup-1.9.0.exe` | The setup. Adds Projection Team to Program Files, the Start menu and the desktop. |
-| `ProjectionTeam-1.9.0-x64.msi` | The same app as a plain Windows Installer package, for IT deployment. Earlier versions also update themselves from it. |
-| `ProjectionTeam.exe` | A portable copy. Runs from any folder or USB stick without installing. |
+| `ProjectionTeamSetup-1.10.0.exe` | The setup. Adds Projection Team to Program Files, the Start menu and the desktop. |
 
 ### Requirements
 
@@ -40,13 +38,13 @@ NDI uses the most processor time, because every NDI source is drawn in software 
 
 ### Install
 
-1. Download `ProjectionTeamSetup-1.9.0.exe` and open it.
+1. Download `ProjectionTeamSetup-1.10.0.exe` and open it.
 2. The setup is not code-signed yet, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info ▸ Run anyway**.
 3. Click **Install**, then **Yes** when Windows asks for permission. **Options** picks another folder (the default is `C:\Program Files\Projection Team`). When it finishes, **Open Projection Team** starts it. After that, use the Start menu or the desktop shortcut.
 
 ### Updates
 
-Projection Team checks for a new version about 10 seconds after it starts, and **Help ▸ Check for updates…** checks on demand. When there is one, a window shows what's new. **Update now** downloads it, checks it against the checksum GitHub publishes, closes Projection Team, installs it in the same folder and opens it again. Windows asks for permission to install. The portable `.exe` replaces itself the same way. **Later** asks again at the next start, and **Skip this version** stops asking about that version. Automatic updates start with version 1.1.0, so install a newer version by hand once if you have 1.0.0.
+Projection Team checks for a new version about 10 seconds after it starts, and **Help ▸ Check for updates…** checks on demand. When there is one, a window shows what's new. **Update now** downloads it, checks it against the checksum GitHub publishes, closes Projection Team, installs it in the same folder and opens it again. Windows asks for permission to install. Portable copies from earlier versions open the release page instead: download the setup there. **Later** asks again at the next start, and **Skip this version** stops asking about that version. Automatic updates start with version 1.1.0, so install a newer version by hand once if you have 1.0.0.
 
 The update window never interrupts a service: while any output (main, stage, stream or NDI) is on, it waits until they are all off. It appears without taking the keyboard, so a key meant for the slides cannot start an update.
 
