@@ -11,11 +11,11 @@ New Projection is offline worship presentation software for Windows, in the same
 
 ## Download
 
-**[⬇ Download New Projection for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.16.3.exe)** · [All releases](https://github.com/robertnarak/Projection-releases/releases) · [Website](https://robertnarak.github.io/Projection-releases/)
+**[⬇ Download New Projection for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.16.4.exe)** · [Website](https://robertnarak.github.io/Projection-releases/)
 
 | File | What it is |
 | --- | --- |
-| `ProjectionTeamSetup-1.16.3.exe` | The setup. Adds New Projection to Program Files, the Start menu and the desktop. |
+| `ProjectionTeamSetup-1.16.4.exe` | The setup. Adds New Projection to Program Files, the Start menu and the desktop. |
 
 ### Requirements
 
@@ -40,7 +40,7 @@ NDI uses the most processor time, because every NDI source is drawn in software 
 
 ### Install
 
-1. Download `ProjectionTeamSetup-1.16.3.exe` and open it.
+1. Download `ProjectionTeamSetup-1.16.4.exe` and open it.
 2. The setup is not code-signed yet, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info ▸ Run anyway**.
 3. Click **Install**, then **Yes** when Windows asks for permission. **Options** picks another folder (the default is `C:\Program Files\New Projection`). When it finishes, **Open New Projection** starts it. After that, use the Start menu or the desktop shortcut.
 4. If the PC has no NDI runtime yet, the setup also opens NDI's own runtime installer (free, for the NDI outputs). Accept its licence and click through it. If you cancel it, New Projection still installs and NDI stays off.
@@ -94,7 +94,7 @@ Drag the edge of the on-air column to make it wider or narrower, and the grip un
 
 **Section labels.** In the Ledger, Summary and List views, a small coloured label names each slide's section: Verse 1, Chorus, Bridge. In Ledger it stands beside the first slide of the section, with a thin line between sections. In a narrow panel, or when the name is long, it stands above the words.
 
-**Extra screens.** **Options › Extra screens**, or **Output › Extra screens…**, can add up to four more outputs, such as a lobby TV or an overflow projector. Each one has a name, a display, and what it shows: the same as Audience, the live slide in another song and scripture theme, or its own loop of announcement slides or a picture or video. A loop keeps playing when you press Logo, Clear text or Black. In a Theme box, type part of a name to shorten the list. Turn an extra screen on or off from **Live**. Right-click a picture or video in **Media** and choose **Play on extra screen** to send that file to one of those screens: it becomes the screen’s own loop, and the output turns on if it was off. With none added, the operator window is unchanged.
+**Extra screens.** **Options › Extra screens**, or **Output › Extra screens…**, can add up to four more outputs, such as a lobby TV or an overflow projector. Each one has a name, a display, and what it shows: the same as Audience, the live slide in another song and scripture theme, or its own loop of announcement slides or a picture or video. A loop keeps playing when you press Logo, Clear text or Black. In a Theme box, type part of a name to shorten the list. Turn an extra screen on or off from **Live**. Right-click a theme and choose **Default for extra screen** to set that extra screen’s look: a screen that follows live uses the theme for songs and scripture, and a loop uses it for its slides. A screen that was the same as Audience switches to **Follow live, other look**. The submenu lists extra screens already added, and is hidden when none exist. Right-click a picture or video in **Media** and choose **Play on extra screen** to send that file to one of those screens: it becomes the screen’s own loop, and the output turns on if it was off. With none added, the operator window is unchanged.
 
 The screen button in the Live panel's header chooses what the live screen shows: the **Audience** screen, the **Lower third** that goes to the stream and NDI (over a checkerboard where it is see-through), or the **Stage** screen. Each choice says whether that output is on. A running output is mirrored frame for frame, so a live video or motion background moves on the live screen too; an output that is off is drawn as it would look. A small tag beside LIVE names the output when it is not the audience screen.
 
@@ -379,10 +379,10 @@ The phone remote lets you run the service from a phone or tablet on the same net
 The phone has three tabs:
 
 - **Themes**: the themes the box at the top right of Preview offers. These are the themes in today's service folder, or every theme when no folder is chosen. Pick one for the queued item or for the live item.
-- **Service**: the schedule. Tap an item to queue it in Preview, then press **Go live**. **Go live** on a row sends that item straight to the screen. Either **Go live** then switches to the Live tab. **+ Add a song** searches the song library by title, number or a line of the words, and **Add** puts the song at the end of the schedule. What's queued and live stays as it is.
-- **Live**: the live item's slides as text. Tap a slide to put it on screen. **Show screen** adds a small picture of what the audience sees now, pinned above the slides. It updates about once a second, so videos and motion backgrounds move too. **Hide screen** turns it off again. It is off until you turn it on, and each phone remembers its choice.
+- **Service**: the schedule. Tap an item to queue it in Preview, then press **Go live**. The queued item's slides are listed: tap one to choose where **Go live** starts. **Go live** on a row sends that item straight to the screen. Either **Go live** then switches to the Live tab. **+ Add a song** searches the song library by title, number or a line of the words, and **Add** puts the song at the end of the schedule. **+ Add scripture** takes a reference such as `John 3:16-18` (and a Bible, if more than one is loaded) and puts that passage at the end. What's queued and live stays as it is.
+- **Live**: the live item's slides as text. Tap a slide to put it on screen. Section chips jump to Verse, Chorus and the rest of a song. When lines are stepped by hand, the phone shows *line 2 of 4*. A live countdown shows the time left. If a video or a sound track is playing, Play, Pause and ±10 seconds appear. **Messages** sets or takes down an audience alert or a stage message. **Show screen** adds a small picture of what the audience sees now, pinned above the slides. It updates about once a second, so videos and motion backgrounds move too. **Hide screen** turns it off again. It is off until you turn it on, and each phone remembers its choice.
 
-**Prev**, **Next**, **Black**, **Logo** and **Clear text** stay at the bottom of every tab. Everything the operator does on the computer shows on the phone straight away, and several phones can connect at once. The status bar shows how many phones are connected.
+**Prev**, **Next**, **Black**, **Logo** and **Clear text** stay at the bottom of every tab. While a phone is signed in it asks to keep the screen awake. The remote follows the language chosen on the computer. On a tablet in landscape, Service and Live sit side by side. Everything the operator does on the computer shows on the phone straight away, and several phones can connect at once. The status bar shows how many phones are connected.
 
 **Phones** in **Options › Phone remote** lists the phones waiting for approval and the approved ones. For each approved phone it shows whether it is connected now or when it was last seen. Click a name to rename the phone. **Remove** signs the phone out at once, and it must enter the PIN and be approved again to come back. Approve, Decline, Remove and renaming take effect straight away, without Save.
 
@@ -444,8 +444,8 @@ Saving runs in the background and every file is written atomically. Schedules sa
 Install the [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and run these commands from the project folder:
 
 ```powershell
-dotnet build -c Release
-dotnet run -c Release --no-build
+dotnet build SecondEdition/ProjectionTeam2.csproj -c Release
+dotnet run --project SecondEdition/ProjectionTeam2.csproj -c Release --no-build
 ```
 
 The app targets `net10.0-windows10.0.19041.0` (Windows 10 2004 or later). The newer target gives it the PDF renderer built into Windows. It uses no NuGet packages.
@@ -453,14 +453,14 @@ The app targets `net10.0-windows10.0.19041.0` (Windows 10 2004 or later). The ne
 To build the installer, run:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.16.3
+powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.16.4
 ```
 
 It publishes the app as a self-contained folder (`bin\publish-app\`), then wraps it in `ProjectionTeam-<version>-x64.msi` with [WiX](https://wixtoolset.org/) (restored from NuGet on the first build). Keep the `UpgradeCode` in `installer\Package.wxs` unchanged so new versions upgrade old installs.
 
 It also builds `installer\Setup\bin\x64\Release\ProjectionTeamSetup-<version>.exe`, a WiX bundle around the MSI with its own window (`installer\Setup\Theme.xml`, words in `Theme.wxl`, pictures from `Assets\make-setup-art.ps1`). The setup replaces the MSI's entry in Apps. Keep the `UpgradeCode` in `installer\Setup\Bundle.wxs` unchanged too.
 
-To ship an update: raise `<Version>` in `SecondEdition/ProjectionTeam2.csproj`, run `installer\build.ps1` (it uses that version), then publish a release on `robertnarak/Projection-releases` tagged `v<version>`. Attach only `ProjectionTeamSetup-<version>.exe`: from 1.10.0 releases carry no `.msi` and no portable `ProjectionTeam.exe` (the MSI is still built, because the setup wraps it). Installed copies from 1.2.0 on update through the setup; portable copies and installs older than 1.2.0 find no file of theirs and open the release page, where the setup is. Installed copies find it through the GitHub *latest release* API (`Updater.cs`); development builds only check from the Help menu.
+To ship an update: raise `<Version>` in `SecondEdition/ProjectionTeam2.csproj`, run `installer\build.ps1` (it uses that version), then publish a release on `robertnarak/Projection-releases` tagged `v<version>`. Attach only `ProjectionTeamSetup-<version>.exe`: from 1.10.0 releases carry no `.msi` and no portable `ProjectionTeam.exe` (the MSI is still built, because the setup wraps it). Installed copies from 1.2.0 on update through the setup; portable copies and installs older than 1.2.0 find no file of theirs and open the current setup download. Installed copies find it through the GitHub *latest release* API (`Updater.cs`); development builds only check from the Help menu. Public pages link only to that setup download.
 
 ## Code map
 
