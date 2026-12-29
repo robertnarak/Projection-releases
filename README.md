@@ -11,11 +11,11 @@ New Projection is offline worship presentation software for Windows, in the same
 
 ## Download
 
-**[⬇ Download New Projection for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.16.4.exe)** · [Website](https://robertnarak.github.io/Projection-releases/)
+**[⬇ Download New Projection for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.16.5.exe)** · [Website](https://robertnarak.github.io/Projection-releases/)
 
 | File | What it is |
 | --- | --- |
-| `ProjectionTeamSetup-1.16.4.exe` | The setup. Adds New Projection to Program Files, the Start menu and the desktop. |
+| `ProjectionTeamSetup-1.16.5.exe` | The setup. Adds New Projection to Program Files, the Start menu and the desktop. |
 
 ### Requirements
 
@@ -40,7 +40,7 @@ NDI uses the most processor time, because every NDI source is drawn in software 
 
 ### Install
 
-1. Download `ProjectionTeamSetup-1.16.4.exe` and open it.
+1. Download `ProjectionTeamSetup-1.16.5.exe` and open it.
 2. The setup is not code-signed yet, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info ▸ Run anyway**.
 3. Click **Install**, then **Yes** when Windows asks for permission. **Options** picks another folder (the default is `C:\Program Files\New Projection`). When it finishes, **Open New Projection** starts it. After that, use the Start menu or the desktop shortcut.
 4. If the PC has no NDI runtime yet, the setup also opens NDI's own runtime installer (free, for the NDI outputs). Accept its licence and click through it. If you cancel it, New Projection still installs and NDI stays off.
@@ -316,7 +316,7 @@ The **Presentations** tab lists PowerPoint and PDF files you have imported and p
 
 ## Media
 
-The Media tab holds **Videos**, **Images** and **Audio** (`.mp3`, `.wav`, `.wma`, `.m4a`, `.aac`, `.flac`, `.ogg`). The button at the bottom right switches between Large, Medium and Small icons, List, Details and Tiles, the same views as the Themes tab. Ctrl+mouse wheel over the list does the same.
+The Media tab holds **Videos**, **Images** and **Audio** (`.mp3`, `.wav`, `.wma`, `.m4a`, `.aac`, `.flac`, `.ogg`). The button at the bottom right switches between Large, Medium and Small icons, List, Details and Tiles, the same views as the Themes tab. Ctrl+mouse wheel over the list does the same. Live inputs (screens, windows, cameras and NDI) start as a list, so the names stay readable; the same button changes that view too.
 
 Imported files are **copied into the open profile** (`Media\Videos`, `Media\Images`, `Media\Audio`), so the library keeps working if the original is moved or deleted. Large copies show a progress window with Cancel. To link files where they are instead, turn off **Options ▸ Copy imported media into the profile folder**.
 
@@ -453,7 +453,7 @@ The app targets `net10.0-windows10.0.19041.0` (Windows 10 2004 or later). The ne
 To build the installer, run:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.16.4
+powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.16.5
 ```
 
 It publishes the app as a self-contained folder (`bin\publish-app\`), then wraps it in `ProjectionTeam-<version>-x64.msi` with [WiX](https://wixtoolset.org/) (restored from NuGet on the first build). Keep the `UpgradeCode` in `installer\Package.wxs` unchanged so new versions upgrade old installs.
