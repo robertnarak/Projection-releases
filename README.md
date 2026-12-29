@@ -9,13 +9,15 @@ New Projection is offline worship presentation software for Windows, in the same
 - **Phone remote**: run the service from an Android phone, iPhone or tablet on the same Wi‑Fi. Nothing to install on the phone.
 - **Extra screens**: optional lobby, overflow or alternate-lyrics outputs. Add them in **Options › Extra screens** and turn each one on from the **Live** menu. The Stage, Stream, NDI and Audience switches stay as they are.
 
+New installations show Stream and Audience on the toolbar. To show Stage, open **Options › Stage and alerts**. To show or hide Stream and NDI independently, open **Options › Stream and NDI**. The Stage and Stream switches also control the Stage and Lower third choices beside the live preview. Hiding a control leaves its output running. Use the **Output** menu to start or stop it.
+
 ## Download
 
-**[⬇ Download New Projection for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.16.6.exe)** · [Website](https://robertnarak.github.io/Projection-releases/)
+**[⬇ Download New Projection for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.16.7.exe)** · [Website](https://robertnarak.github.io/Projection-releases/)
 
 | File | What it is |
 | --- | --- |
-| `ProjectionTeamSetup-1.16.6.exe` | The setup. Adds New Projection to Program Files, the Start menu and the desktop. |
+| `ProjectionTeamSetup-1.16.7.exe` | The setup. Adds New Projection to Program Files, the Start menu and the desktop. |
 
 ### Requirements
 
@@ -40,7 +42,7 @@ NDI uses the most processor time, because every NDI source is drawn in software 
 
 ### Install
 
-1. Download `ProjectionTeamSetup-1.16.6.exe` and open it.
+1. Download `ProjectionTeamSetup-1.16.7.exe` and open it.
 2. The setup is not code-signed yet, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info ▸ Run anyway**.
 3. Click **Install**, then **Yes** when Windows asks for permission. **Options** picks another folder (the default is `C:\Program Files\New Projection`). When it finishes, **Open New Projection** starts it. After that, use the Start menu or the desktop shortcut.
 4. If the PC has no NDI runtime yet, the setup also opens NDI's own runtime installer (free, for the NDI outputs). Accept its licence and click through it. If you cancel it, New Projection still installs and NDI stays off.
@@ -453,7 +455,7 @@ The app targets `net10.0-windows10.0.19041.0` (Windows 10 2004 or later). The ne
 To build the installer, run:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.16.6
+powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.16.7
 ```
 
 It publishes the app as a self-contained folder (`bin\publish-app\`), then wraps it in `ProjectionTeam-<version>-x64.msi` with [WiX](https://wixtoolset.org/) (restored from NuGet on the first build). Keep the `UpgradeCode` in `installer\Package.wxs` unchanged so new versions upgrade old installs.
