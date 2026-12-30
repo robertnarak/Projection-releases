@@ -9,15 +9,15 @@ New Projection is offline worship presentation software for Windows, in the same
 - **Phone remote**: run the service from an Android phone, iPhone or tablet on the same Wi‑Fi. Nothing to install on the phone.
 - **Extra screens**: optional lobby, overflow or alternate-lyrics outputs. Add them in **Options › Extra screens** and turn each one on from the **Live** menu. The Stage, Stream, NDI and Audience switches stay as they are.
 
-New installations show Stream and Audience on the toolbar. To show Stage, open **Options › Stage and alerts**. To show or hide Stream and NDI independently, open **Options › Stream and NDI**. The Stage and Stream switches also control the Stage and Lower third choices beside the live preview. Hiding a control leaves its output running. Use the **Output** menu to start or stop it.
+New installations show Stream and Audience on the toolbar. To show Stage, open **Options › Stage and alerts**. To show or hide Stream and NDI independently, open **Options › Stream and NDI**. These switches also control the choices beside the live preview. With NDI visible, each selected NDI output gets its own preview. Hiding a control leaves its output running. Use the **Output** menu to start or stop it.
 
 ## Download
 
-**[⬇ Download New Projection for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.16.8.exe)** · [Website](https://robertnarak.github.io/Projection-releases/)
+**[⬇ Download New Projection for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.16.9.exe)** · [Website](https://robertnarak.github.io/Projection-releases/)
 
 | File | What it is |
 | --- | --- |
-| `ProjectionTeamSetup-1.16.8.exe` | The setup. Adds New Projection to Program Files, the Start menu and the desktop. |
+| `ProjectionTeamSetup-1.16.9.exe` | The setup. Adds New Projection to Program Files, the Start menu and the desktop. |
 
 ### Requirements
 
@@ -42,7 +42,7 @@ NDI uses the most processor time, because every NDI source is drawn in software 
 
 ### Install
 
-1. Download `ProjectionTeamSetup-1.16.8.exe` and open it.
+1. Download `ProjectionTeamSetup-1.16.9.exe` and open it.
 2. The setup is not code-signed yet, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info ▸ Run anyway**.
 3. Click **Install**, then **Yes** when Windows asks for permission. **Options** picks another folder (the default is `C:\Program Files\New Projection`). When it finishes, **Open New Projection** starts it. After that, use the Start menu or the desktop shortcut.
 4. If the PC has no NDI runtime yet, the setup also opens NDI's own runtime installer (free, for the NDI outputs). Accept its licence and click through it. If you cancel it, New Projection still installs and NDI stays off.
@@ -98,7 +98,9 @@ Drag the edge of the on-air column to make it wider or narrower, and the grip un
 
 **Extra screens.** **Options › Extra screens**, or **Output › Extra screens…**, can add up to four more outputs, such as a lobby TV or an overflow projector. Each one has a name, a display, and what it shows: the same as Audience, the live slide in another song and scripture theme, or its own loop of announcement slides or a picture or video. A loop keeps playing when you press Logo, Clear text or Black. In a Theme box, type part of a name to shorten the list. Turn an extra screen on or off from **Live**. Right-click a theme and choose **Default for extra screen** to set that extra screen’s look: a screen that follows live uses the theme for songs and scripture, and a loop uses it for its slides. A screen that was the same as Audience switches to **Follow live, other look**. The submenu lists extra screens already added, and is hidden when none exist. Right-click a picture or video in **Media** and choose **Play on extra screen** to send that file to one of those screens: it becomes the screen’s own loop, and the output turns on if it was off. With none added, the operator window is unchanged.
 
-The screen button in the Live panel's header chooses what the live screen shows: the **Audience** screen, the **Lower third** that goes to the stream and NDI (over a checkerboard where it is see-through), or the **Stage** screen. Each choice says whether that output is on. A running output is mirrored frame for frame, so a live video or motion background moves on the live screen too; an output that is off is drawn as it would look. A small tag beside LIVE names the output when it is not the audience screen.
+Use the screen button in the Live panel's header or the icons beside the picture to watch **Audience**, **Stream**, **NDI Main**, **NDI Lower third** (NDI LT), **NDI Stage**, **Stage** or an extra screen. Selecting a preview leaves the outputs unchanged. A tag beside LIVE identifies the selected output when you switch away from Audience.
+
+Stream and NDI show their own cameras even when both are running. Without a camera, Stream shows its green or black key colour, or a checkerboard for fill and key. NDI Lower third shows its transparent areas over a checkerboard. You can preview a feed with its output off. Switch to **Thumbnails** in the screen menu to compare feeds side by side.
 
 Every window, editor and dialog uses the same graphite palette in dark mode and the same light greys in light mode. The app is set in [Inter](https://rsms.me/inter/), a clean Swiss-style typeface in the Helvetica tradition. It is built into New Projection under the SIL Open Font License, so it needs no installing, and new themes, layers, countdowns and presentations start in it too. Themes you already have keep their own fonts. An editor bigger than the screen opens shrunk to fit it.
 
@@ -122,7 +124,7 @@ The workflow matches other worship presentation software:
      - When the next slide has a different still background, Fade, Dissolve and Blend fade the background too. A change to or from a video background blends the whole picture from a still while the new video opens.
      - Logo, Black and Clear blend even with a words-only transition. Video items can blend from a still of the old picture.
      - Stepping back a slide runs Cover, Push, Reveal and Wipe the other way. The same choice is in **Options › Presentation › Service transition**.
-   - **Message ▾** holds **Text slides…** (announcement slides for the schedule), **Countdown…**, **Alert…** and **Stage message…**. The button turns red while an alert is up and green while a stage message is; click the ticked item again to take it down.
+   - **Message ▾** holds **Text slides…** (announcement slides for the schedule), **Countdown…**, **Alert…**, **Stage message…** and **Speaker name…**. The button turns red while an alert is up and green while a stage message or a speaker's name is; click the ticked item again to take it down.
    - **Alert** shows a banner to the audience, for example a nursery call.
    - **Stage msg** shows a note to the people on stage only.
 
@@ -242,6 +244,27 @@ Everything for the stream and NDI is on one page: **Options › Stream and NDI**
 
 Lower-third themes are left out of the big-screen theme lists (Preview theme box, Song themes, Scripture themes).
 
+### Camera with lower third
+
+**Output › Camera with lower third** puts a camera or NDI source behind the lower third on any of these outputs: Audience, Stream, NDI Main, NDI Lower third and each extra screen that follows the live service. Each output has its own choice, which applies at once and is kept with the profile. **Off** brings back the output's normal picture.
+
+- The lower thirds and their transition are the ones chosen in **Options › Stream and NDI**.
+- The camera stays on between items. **Clear text** and **Clear all** (Esc) leave the camera on its own, and **Black** blacks it out.
+- On Audience, NDI Main and extra screens, videos, pictures, presentations and **Logo** take over the full screen, and the camera comes back afterwards. Alerts still show at the top. A video layer inside a lower-third theme shows as a still on these outputs.
+- On Stream and NDI Lower third, the camera takes the place of the key colour or transparency, and the key screen closes while it is on.
+
+**Speaker name.** **Message ▾ › Speaker name…** opens a window for a speaker's name bar. Type the name and an optional title, pick a template and press **Show now**, or **Save** to keep it for later. It appears on every output that shows lower thirds, takes the place of the words there and stays up through Clear text. Click the item again to take it down. **Clear all** (Esc) and opening a new schedule also remove the name and stop its timer. The last name, title, picture, look and timing are offered again next time.
+
+- **Templates:** twelve come with the app, from Broadcast and Gilded to Aurora and Frame. Their bars fit the length of the words. **Save as template…** keeps your look, and right-clicking one of yours renames or deletes it. **Reset** undoes your changes to a template.
+- **Look:** colours and ready-made palettes, the font, size, weight and spacing of the name and the title, overall size, corners, shadow, side and height.
+- **Animation:** Build, Wipe, Slide in, Rise, Fade, Zoom or Cut. **Play** shows it in the preview. The name leaves the way it came in.
+- **Logo or photo…** adds a picture from the Media library, shown round, square or as a logo.
+- **Hide after** takes the name down by itself after a number of seconds.
+- **In the schedule.** **Add to schedule** in that window, or **Speaker…** in the schedule's add menu, keeps the speaker with this service. The row holds its own name, title, picture, look and timing, and **Edit this item…** changes them. Send it live to show the name over what is on screen, and again to take it down. **Next** stops at a speaker row, and the following **Next** takes the name down and moves on. Sending another item live also takes it down. The **Message** menu lists the speakers in the open schedule. If you show the next speaker from this menu at the end of an item, **Next** continues past that speaker. Showing a later speaker leaves intervening items in order.
+- The preview shows the camera when an output has one. See-through looks and soft shadows suit a camera or NDI best; Broadcast and Momentum use solid colours for a green chroma key.
+
+**Camera in a theme.** In the theme designer, set the background **Type** to **Camera** and choose a camera or NDI source. It fills the screen behind the words, and **Darken** applies to it. A background set on the item itself wins. Thumbnails, and the screen while the camera is starting or missing, show the theme's colour. **Camera Lyrics** and **Camera Verse** suit this, as their words sit low.
+
 ### Finding and arranging themes
 
 - **Search:** the box at the top right of the Themes tab searches theme names and what they are used for (songs, scripture, lower third, default). It searches within the open category or folder. Esc clears it.
@@ -318,7 +341,7 @@ The **Presentations** tab lists PowerPoint and PDF files you have imported and p
 
 ## Media
 
-The Media tab holds **Videos**, **Images** and **Audio** (`.mp3`, `.wav`, `.wma`, `.m4a`, `.aac`, `.flac`, `.ogg`). The button at the bottom right switches between Large, Medium and Small icons, List, Details and Tiles, the same views as the Themes tab. Ctrl+mouse wheel over the list does the same. Live inputs (screens, windows, cameras and NDI) start as a list, so the names stay readable; the same button changes that view too.
+The Media tab holds **Videos**, **Images** and **Audio** (`.mp3`, `.wav`, `.wma`, `.m4a`, `.aac`, `.flac`, `.ogg`). The button at the bottom right switches between Large, Medium and Small icons, List, Details and Tiles, the same views as the Themes tab. Ctrl+mouse wheel over the list does the same. Live inputs (screens, windows, cameras and NDI) start as a list, so the names stay readable; the same button changes that view too. When OBS is installed, **OBS Virtual Camera** appears under **Cameras**.
 
 Imported files are **copied into the open profile** (`Media\Videos`, `Media\Images`, `Media\Audio`), so the library keeps working if the original is moved or deleted. Large copies show a progress window with Cancel. To link files where they are instead, turn off **Options ▸ Copy imported media into the profile folder**.
 
@@ -422,7 +445,7 @@ Like EasyWorship, everything belongs to a **profile**: a folder with its own son
 - **View ▸ Profiles** lists the profiles; pick one to switch. Switching saves and restarts New Projection, and is refused while an output is on.
 - **View ▸ Profiles ▸ Profile manager…** opens, creates (optionally with the open profile's Bibles), renames, deletes (to the Recycle Bin, or only off the list) and **changes the location** of profiles. **Add existing…** adds a profile folder copied from another computer. A moved profile's file paths are updated the next time it opens. Moving the open profile happens while the app restarts.
 - **Upgrading from 1.4 or earlier:** the first start copies `%APPDATA%\Projection` into a **Default** profile and copies every media file the library linked to into it. The old folder is left as it was, as a backup. Files that could not be found are listed.
-- **Help ▸ Register…** opens a box to create a church account or sign in. Accounts will work after the New Projection website is online.
+- **Help ▸ Register…** uses the same church account as [the website](https://new-projection.vercel.app/). Create an account with your church name, email and password. If asked, confirm the email and sign in. Leave **Stay signed in** off on a shared Windows login. Open this dialog again to sign out. The library stays on the PC and services run without signing in.
 - **Help ▸ About New Projection** shows the version, the End User Agreement and copyright.
 
 Inside a profile:
@@ -455,7 +478,7 @@ The app targets `net10.0-windows10.0.19041.0` (Windows 10 2004 or later). The ne
 To build the installer, run:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.16.8
+powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.16.9
 ```
 
 It publishes the app as a self-contained folder (`bin\publish-app\`), then wraps it in `ProjectionTeam-<version>-x64.msi` with [WiX](https://wixtoolset.org/) (restored from NuGet on the first build). Keep the `UpgradeCode` in `installer\Package.wxs` unchanged so new versions upgrade old installs.
@@ -480,6 +503,7 @@ To ship an update: raise `<Version>` in `SecondEdition/ProjectionTeam2.csproj`, 
 | `Items/` | PDF / PowerPoint conversion and the auto-advance dialog |
 | `Presentations/` | Presentations in the library (`Deck`, `DeckTheme`), the offline generator (`DeckGenerator`, `DeckLayouts`, `DemoDecks`), the studio (`DeckDesignerWindow` and its `Canvas` and `Inspector` partials, `ImproveSlideWindow`, `GenerateDeckWindow`, `DeckCheck`), Present (`DeckShowWindow`) and export (`DeckExport`, `PptxWriter`) |
 | `Countdown/` | The countdown designer, its built-in styles and the timer drawing |
+| `Speaker/` | The speaker name window, its templates, drawing and animation |
 | `Bible.cs` | Zefania XML loader, reference parser, two-version passages and sample passages |
 | `BibleDownloader/` | Separate program that downloads Bibles into a profile. Installed as `BibleDownloader.exe` |
 | `Profiles.cs` | Profile list, opening at start (first-run move from `%APPDATA%`), moving, and copying media into a profile |
@@ -491,7 +515,7 @@ To ship an update: raise `<Version>` in `SecondEdition/ProjectionTeam2.csproj`, 
 | Milestone | Deliverable |
 | --- | --- |
 | Stage layouts | Custom stage display layouts built with the same layer designer. |
-| Stream | A name and title lower third for speakers. NDI audio for videos. |
+| Stream | NDI audio for videos. |
 | Import | EasyWorship 2009 (Paradox) and ProPresenter 7 (protobuf). Schedule import from EasyWorship. |
 | Release | Code-sign the installer. Test mixed DPI and display reconnects on the church's real projector. |
 
