@@ -13,11 +13,11 @@ New installations show Stream and Audience on the toolbar. To show Stage, open *
 
 ## Download
 
-**[⬇ Download New Projection for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.16.9.exe)** · [Website](https://robertnarak.github.io/Projection-releases/)
+**[⬇ Download New Projection for Windows](https://github.com/robertnarak/Projection-releases/releases/latest/download/ProjectionTeamSetup-1.17.0.exe)** · [Website](https://robertnarak.github.io/Projection-releases/)
 
 | File | What it is |
 | --- | --- |
-| `ProjectionTeamSetup-1.16.9.exe` | The setup. Adds New Projection to Program Files, the Start menu and the desktop. |
+| `ProjectionTeamSetup-1.17.0.exe` | The setup. Adds New Projection to Program Files, the Start menu and the desktop. |
 
 ### Requirements
 
@@ -42,7 +42,7 @@ NDI uses the most processor time, because every NDI source is drawn in software 
 
 ### Install
 
-1. Download `ProjectionTeamSetup-1.16.9.exe` and open it.
+1. Download `ProjectionTeamSetup-1.17.0.exe` and open it.
 2. The setup is not code-signed yet, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info ▸ Run anyway**.
 3. Click **Install**, then **Yes** when Windows asks for permission. **Options** picks another folder (the default is `C:\Program Files\New Projection`). When it finishes, **Open New Projection** starts it. After that, use the Start menu or the desktop shortcut.
 4. If the PC has no NDI runtime yet, the setup also opens NDI's own runtime installer (free, for the NDI outputs). Accept its licence and click through it. If you cancel it, New Projection still installs and NDI stays off.
@@ -97,6 +97,12 @@ Drag the edge of the on-air column to make it wider or narrower, and the grip un
 **Section labels.** In the Ledger, Summary and List views, a small coloured label names each slide's section: Verse 1, Chorus, Bridge. In Ledger it stands beside the first slide of the section, with a thin line between sections. In a narrow panel, or when the name is long, it stands above the words.
 
 **Extra screens.** **Options › Extra screens**, or **Output › Extra screens…**, can add up to four more outputs, such as a lobby TV or an overflow projector. Each one has a name, a display, and what it shows: the same as Audience, the live slide in another song and scripture theme, or its own loop of announcement slides or a picture or video. A loop keeps playing when you press Logo, Clear text or Black. In a Theme box, type part of a name to shorten the list. Turn an extra screen on or off from **Live**. Right-click a theme and choose **Default for extra screen** to set that extra screen’s look: a screen that follows live uses the theme for songs and scripture, and a loop uses it for its slides. A screen that was the same as Audience switches to **Follow live, other look**. The submenu lists extra screens already added, and is hidden when none exist. Right-click a picture or video in **Media** and choose **Play on extra screen** to send that file to one of those screens: it becomes the screen’s own loop, and the output turns on if it was off. With none added, the operator window is unchanged.
+
+**When a screen or a camera drops out.** A projector or TV that is unplugged or switched off closes its output, and a red note in the status bar names it. The output comes on again by itself when the same display is back. Click the note to leave it off. A camera that stops sending pictures is opened again until it answers, and the status bar shows its name for as long as it is gone.
+
+**The computer stays awake.** While an output is on, Windows doesn't turn the displays off, start the screen saver, lock or go to sleep by itself, however long nobody touches the computer. This holds for Audience, Stage, Stream, the extra screens and their test windows, and for NDI while a receiver is connected. It ends with the last output. Closing the lid or choosing Sleep still works as usual. On battery, newer laptops may go to sleep all the same, so keep the charger plugged in. In an administrator's terminal, `powercfg /requests` lists New Projection under DISPLAY and SYSTEM meanwhile.
+
+**The app goes first.** While an output is on, New Projection runs ahead of ordinary programs such as OBS or a browser. When the processor is fully busy, the screens and your key presses wait less. The Task Manager then shows its priority as **Above normal**, and a priority you chose there yourself stays. This cannot make up for a laptop that slows itself down under load. So keep the charger plugged in, set **Power mode** to **Best performance** in Windows (Settings › System › Power & battery), and put the laptop on a hard surface where air gets below it. On the laptop used for the tests, the processor then ran more than twice as fast under load, and a video that had stopped again and again was smooth. Also close what you don't need during a service. In OBS, tick **Use hardware decoding when available** for each video, and switch off the videos that nobody sees.
 
 Use the screen button in the Live panel's header or the icons beside the picture to watch **Audience**, **Stream**, **NDI Main**, **NDI Lower third** (NDI LT), **NDI Stage**, **Stage** or an extra screen. Selecting a preview leaves the outputs unchanged. A tag beside LIVE identifies the selected output when you switch away from Audience.
 
@@ -279,7 +285,7 @@ Themes made before layers existed look the same as before. **Export** saves a th
 - **Scripture fills the screen.** Like EasyWorship's auto-size, a short passage grows until it fills the screen, and a long one still shrinks to fit. **Options › Scripture › Scripture layout** turns it off, sets the **Largest size** (default 120) and the **Margin** around the edge (default 50; a theme with its own text box keeps that box). **Even out sizes** (on by default) lets a short verse grow only a little bigger than an average verse, so a one-line verse doesn't tower over the ones around it.
 - **Changing a song for one service.** Edit a song from the schedule and the changes stay in that schedule only; the song in the library is left as it is. Tick **Also save changes to the song in the library** in the editor to update the library song too. **Check Schedule for changes** leaves songs changed this way alone.
 - **Formatting scripture and text.** Right-click a scripture or text item in the schedule and choose **Edit…**. Select words and make them bold, italic or underlined, give them a colour, highlight them like a marker pen (both from a palette of colours, recent colours and a colour picker), or make them bigger or smaller. **Clear formatting** gives them the theme's look again. The preview shows the slide as it will look, and **Split at cursor**, **Merge with next** and **Delete slide** rearrange the slides. The formatting shows on Preview, Live, the stream lower third and NDI, and is saved with the schedule.
-- **Background on a song.** Right-click a song, scripture, text or countdown item and choose **Set background**, or drop a picture or video onto that row. The words keep the theme. Dropping onto empty schedule space still adds a media item. A video background is decoded once: on the main output if it is open, otherwise on the NDI main feed, otherwise on the live monitor. The other screens show the theme colour (or its picture) with a Motion badge, so a laptop is not decoding the same file four times. Theme videos follow the same rule.
+- **Background on a song.** Right-click a song, scripture, text or countdown item and choose **Set background**, or drop a picture or video onto that row. The words keep the theme. Dropping onto empty schedule space still adds a media item. A video background is decoded once: on the main output if it is open, otherwise on the NDI main feed, otherwise on the live monitor. The live monitor, NDI Main, the phone remote and extra screens following the same full-screen video share its picture while keeping their own words and alerts. Independent loops and video layers have separate playback.
 - **Presentations.** Add PDF or PowerPoint files with **File ▸ Add presentation**, by dragging them onto the schedule, or from the **Presentations** tab (see below).
   - Each page becomes a picture slide, at the page's own shape (16:9, 4:3 or portrait), fitted inside 1920×1080.
   - PDFs work on every PC. PowerPoint files (`.pptx`, `.pptm`, `.ppt`, `.pps`, `.ppsx`, `.ppsm`, `.potx`, `.odp`) need Microsoft PowerPoint installed; without it, save the deck as PDF and add the PDF.
@@ -355,6 +361,13 @@ Imported files are **copied into the open profile** (`Media\Videos`, `Media\Imag
   - **Rename**, **File info…** (location, size, dates, length, picture size), **Show in File Explorer**, and **Replace file…** for a file that has moved. Replacing keeps the settings and updates the schedule.
 
   Settings belong to the file and apply wherever it plays. Badges on the tile show what is set. A video's sound plays from the main output only.
+- **Right-click a screen, window, camera or NDI source:**
+  - **Edit…** shows the live picture with a frame around the part that shows. Drag the frame or its edges, or turn the mouse wheel, to crop or zoom. Beside it you set the name, the aspect ratio, **Turn** and **Mirror** (for a camera that hangs upside down) and the same colours as for a video. A camera also has **Size and speed**. A screen or window has the mouse pointer and, on Windows 11, **Pictures a second**. **Apply** shows it on the outputs and leaves the window open.
+  - **New view…** makes a part of the picture a source of its own, such as Wide, Pulpit and Choir from one camera. Views are listed under their camera, also for lower thirds and themes. The camera itself is opened only once.
+  - **Freeze the picture** holds the last picture on the screens while you open or look for something on the computer. The Live panel shows **FROZEN** for that long and has a button that ends it. It also ends when the source leaves the screens.
+  - **Aspect ratio**, **Mirror**, **Turn** and **Show the mouse pointer** change those settings without opening the editor. **Rename…** gives the source a name of your own, and **Reset to the original** undoes everything but the name. **Delete this view** removes a view; where it is used, the whole picture of its camera shows from then on.
+
+  Settings belong to the source and apply wherever it is shown. Those of a window count for every window of that program, as titles change with what is open in it. A live item in the schedule has **Edit…** and **Freeze the picture** too.
 
 ## Video formats
 
@@ -370,6 +383,18 @@ Videos play through Windows' own media player, so what plays depends on the code
 | AVI | Only when Windows has the codec inside it (DivX and Xvid often are not). |
 | WebM (VP8, VP9) | Unreliable, even with the Web Media Extensions. |
 | ProRes and other editing formats | No. |
+
+**Checking playback.** Press **Ctrl+Shift+F9** in the operator window for playback statistics. For a camera, check the negotiated resolution and frame rate. Windows cameras request up to 1920×1080 and prefer 60 fps when the device offers it, unless you chose another **Size and speed** for the camera (right-click it in **Media** and choose **Edit…**). When another app controls the device, Windows may supply a different format. OBS Virtual Camera and NDI sources come with the size and rate at which they are sent. On Windows 11, captured windows and screens come up to 60 times a second, of which a small laptop shows some 50, and you can choose 30 or 60 for each (**Edit…**, **Pictures a second**). On Windows 10 it is up to 30.
+
+- **Windows** means that Windows itself shows the video, the camera or any other live input (OBS Virtual Camera, an NDI source, a captured window or screen) right behind the Audience output and the extra screens, and the app only draws the words and the fades above it. That is the normal case there. Once something changes how the video looks, such as a colour filter, the app draws it for that long.
+- **D3D11** means frames use a shared GPU surface. The displayed dimensions describe the surface. At normal zoom, a 16:9 video larger than 1080p is scaled once to 1920×1080 when all connected displays are HD or smaller at open time. Reopen the clip after connecting a higher-resolution output. The decoder itself may still run on the CPU. **CPU** means the pictures of a camera or another live input come through the computer's memory and the app draws them. **WPF** means the compatibility player is active and detailed frame counts are unavailable.
+- **Received** counts incoming pictures or file frame notifications. **Submitted** counts updates handed to WPF, or to Windows where it shows them. **Replaced** counts pictures that gave way to newer ones. Some are replaced in the first seconds, until Windows has taken over, so look whether the number goes on rising. This keeps latency bounded when a display or computer cannot keep up. Camera timestamp gaps are estimates. The counters cannot detect every decoder, projector or network drop.
+- **On screen after** tells how many milliseconds a picture takes to the screen: about 30 where Windows shows the video. Where the app draws it, about 100 with one screen and up to 200 with several and NDI. The sound waits as long. What a projector adds is not in it.
+- **Sound** tells how many milliseconds the sound of a video is ahead of the picture (or behind, with a minus). Up to 40 goes unnoticed. The figure is missing while the video is silent or plays at another speed, and when Windows' own player has to play the sound.
+- **Pushed on** counts how often a video stood still and the app got it going again. That happens now and then about a second after another video began or ended, and more often on an overloaded computer. The video goes on at the next key picture (keyframe) of its file, so a background video should have one every second. One with sound loses a quarter of a second of it. If the count goes up all the time, turn off an extra screen or NDI, or use smaller videos.
+- Test with the actual displays, overlays, NDI receivers and capture devices in use. Choose a refresh rate matching the source, such as 59.94 or 60 Hz. A 30 Hz output cannot display 60 distinct frames per second. NDI Main has its own rate in **Options › Stream and NDI**; on a computer that is short of power, 30 leaves more for the screens than 60.
+- To record an output with another program, use the **Stream** output, NDI or the whole display. The Audience window recorded by itself has only the words: its video is in a window behind it.
+- **If videos or cameras stay black or flicker on a screen,** the graphics driver may have trouble with the way they are shown. Update the driver first. If that does not help, close New Projection, press **Windows+R**, type `setx PROJECTION_DIRECT_VIDEO 0`, press Enter and start New Projection again. The app then draws the videos itself, which takes more of the computer. If that does not help either, do the same with `setx PROJECTION_LEGACY_VIDEO 1`, which selects the older player. `setx PROJECTION_DIRECT_VIDEO 1` and `setx PROJECTION_LEGACY_VIDEO 0` put it back.
 
 When a video cannot play, the status bar says so. If in doubt, convert it to MP4 (H.264), for example with HandBrake's "Fast 1080p30" preset, and test it on the service PC before the day.
 
@@ -478,7 +503,7 @@ The app targets `net10.0-windows10.0.19041.0` (Windows 10 2004 or later). The ne
 To build the installer, run:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.16.9
+powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.17.0
 ```
 
 It publishes the app as a self-contained folder (`bin\publish-app\`), then wraps it in `ProjectionTeam-<version>-x64.msi` with [WiX](https://wixtoolset.org/) (restored from NuGet on the first build). Keep the `UpgradeCode` in `installer\Package.wxs` unchanged so new versions upgrade old installs.
@@ -500,6 +525,7 @@ To ship an update: raise `<Version>` in `SecondEdition/ProjectionTeam2.csproj`, 
 | `Ndi/` | NDI runtime bindings and the off-screen sender |
 | `Remote/`, `MainWindow.Remote.cs` | The phone remote: a small web and WebSocket server (`RemoteServer`), the page it serves (`Remote/wwwroot`), and the commands and state it exchanges with the operator console |
 | `Media/` | Media playback (`MediaClip`), the transport bar, the media editor and file info, and the colour filter shader |
+| `Inputs/`, `MainWindow.LiveSources.cs` | Live sources: cameras, OBS Virtual Camera, NDI sources, captured screens and windows. Their settings, views, the Edit window and Freeze (`docs/Live-sources.md`) |
 | `Items/` | PDF / PowerPoint conversion and the auto-advance dialog |
 | `Presentations/` | Presentations in the library (`Deck`, `DeckTheme`), the offline generator (`DeckGenerator`, `DeckLayouts`, `DemoDecks`), the studio (`DeckDesignerWindow` and its `Canvas` and `Inspector` partials, `ImproveSlideWindow`, `GenerateDeckWindow`, `DeckCheck`), Present (`DeckShowWindow`) and export (`DeckExport`, `PptxWriter`) |
 | `Countdown/` | The countdown designer, its built-in styles and the timer drawing |
@@ -509,6 +535,7 @@ To ship an update: raise `<Version>` in `SecondEdition/ProjectionTeam2.csproj`, 
 | `Profiles.cs` | Profile list, opening at start (first-run move from `%APPDATA%`), moving, and copying media into a profile |
 | `SongEditorWindow`, `SongImportWindow`, `ThemeEditorWindow`, `SettingsWindow`, `TextPromptWindow`, `ProfileManagerWindow`, `AboutWindow`, `RegisterWindow`, `ProgressWindow` | Dialogs |
 | `OutputWindow.cs` | Borderless full-screen output and test-window mode |
+| `StayAwake.cs` | Keeps the displays and the computer on while an output is on |
 
 ## Next steps
 
